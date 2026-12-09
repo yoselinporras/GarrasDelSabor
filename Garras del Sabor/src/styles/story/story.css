@@ -1,0 +1,57 @@
+/* CONTENEDOR GENERAL */
+.story-section {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5rem;
+  padding: 5rem;
+}
+
+/* TEXTO */
+.story-text {
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* TITULO */
+.story-text h2 {
+  color: var(--tertiary);
+  font-family: var(--font-main);
+  font-size: var(--h1-size);
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin-bottom: 2rem;
+}
+
+/* PARRAFOS */
+.story-text p {
+  color: var(--quaternary);
+  font-family: var(--font-main);
+  font-size: 20px;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+}
+
+/* IMAGEN */
+.story-image {
+  width: 45%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.story-image img {
+  width: 100%;
+  max-width: 500px;
+  object-fit: contain;
+  border-radius: 20px;
+  background: rgba(0, 0, 0, 0.12);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255,255,255,0.05);
+  padding: 1.5rem;
+}

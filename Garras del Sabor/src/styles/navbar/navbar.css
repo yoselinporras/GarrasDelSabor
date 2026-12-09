@@ -1,0 +1,105 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 72px;
+  padding: 0.8rem 3rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 999;
+  opacity: 0;
+  transform: translateY(-100%);
+  transition: 0.6s ease;
+  background: rgba(47, 93, 62, 0.85);
+  backdrop-filter: blur(8px);
+}
+
+/* APARECER */
+.navbar.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* IZQUIERDA */
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+}
+
+.navbar-left img {
+  width: 70px;
+  object-fit: contain;
+}
+
+/* LINKS */
+.navbar-links {
+  display: flex;
+  gap: 2rem;
+}
+
+.navbar-links button {
+  background: none;
+  border: none;
+  color: var(--tertiary);
+  font-family: var(--font-main);
+  font-size: 24px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.navbar-links button:hover {
+  opacity: 0.7;
+}
+
+/* DERECHA */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.navbar-right img {
+  width: 55px;
+  object-fit: contain;
+}
+
+/* BOTON LOGO */
+
+.navbar-logo-button {
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* LINKS */
+
+.navbar-links button,
+.mobile-menu button {
+  position: relative;
+}
+
+/* LINEA */
+.navbar-links button::after,
+.mobile-menu button::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0%;
+  height: 2px;
+  background: var(--tertiary);
+  transition: width 0.3s ease;
+}
+
+/* HOVER */
+.navbar-links button:hover::after,
+.mobile-menu button:hover::after {
+  width: 100%;
+}

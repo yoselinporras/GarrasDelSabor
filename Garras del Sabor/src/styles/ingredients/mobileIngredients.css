@@ -1,0 +1,84 @@
+.mobile-ingredients {
+
+  width: 100%;
+
+  min-height: 100vh;
+
+  padding: 6rem 2rem;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  gap: 4rem;
+}
+
+/* TITULO */
+
+.mobile-ingredients h2 {
+
+  color: var(--tertiary);
+
+  font-family: var(--font-main);
+
+  font-size: 32px;
+
+  font-weight: 600;
+
+  margin-bottom: 2rem;
+}
+
+/* CARD */
+
+.ingredient-card {
+
+  width: 100%;
+
+  max-width: 320px;
+
+  min-height: 280px;
+
+  padding: 2rem;
+
+  background: rgba(255,255,255,0.04);
+
+  border: 1px solid rgba(230,198,91,0.2);
+
+  backdrop-filter: blur(6px);
+
+  border-radius: 18px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  align-items: center;
+
+  gap: 2rem;
+}
+
+/* IMAGEN */
+
+.ingredient-card img {
+
+  width: 180px;
+
+  object-fit: contain;
+}
+
+/* TEXTO */
+
+.ingredient-card p {
+
+  color: var(--quaternary);
+
+  font-family: var(--font-main);
+
+  font-size: 22px;
+
+  text-align: center;
+}

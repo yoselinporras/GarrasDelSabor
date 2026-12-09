@@ -1,0 +1,244 @@
+.final-section {
+
+  position: relative;
+
+  width: 100%;
+
+  min-height: 100vh;
+
+  padding-top: 8rem;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+   gap: 3rem;
+}
+
+/* HEADER */
+
+.final-header {
+
+  text-align: center;
+
+  margin-bottom: 1.5rem;
+  padding-inline: 2rem;
+}
+
+.final-header h2 {
+
+  color: var(--quaternary);
+
+  font-family: var(--font-main);
+
+  font-size: var(--h1-size);
+
+  font-weight: 600;
+
+  margin-bottom: 1rem;
+}
+
+.final-header p {
+
+  color: var(--quaternary);
+
+  font-family: var(--font-main);
+
+  font-size: 22px;
+
+  line-height: 1.5;
+  
+}
+
+/* CONTENIDO */
+
+.final-content {
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  gap: 6rem;
+  margin-bottom: 2rem;
+}
+
+/* IMAGEN */
+
+.final-image img {
+
+  width: 420px;
+
+  object-fit: contain;
+}
+
+/* FORMULARIO */
+
+.final-form {
+
+  width: 380px;
+
+  padding: 3rem;
+
+  border: 1px solid rgba(230, 198, 91, 0.5);
+
+  background: rgba(0, 0, 0, 0.08);
+
+  backdrop-filter: blur(6px);
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 2rem;
+}
+
+/* INPUT GROUP */
+
+.input-group {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  gap: 1rem;
+}
+
+.input-group label {
+
+  color: var(--quaternary);
+
+  font-family: var(--font-main);
+
+  font-size: 22px;
+}
+
+/* INPUT */
+
+.input-group input {
+
+  width: 180px;
+
+  padding: 0.7rem;
+
+  border: none;
+
+  outline: none;
+
+  background: var(--white);
+
+  border-radius: 4px;
+}
+
+/* CHECKBOX */
+
+.checkbox-group {
+
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 0.8rem;
+}
+
+.checkbox-group input {
+
+  margin-top: 4px;
+}
+
+.checkbox-group p {
+
+  color: var(--quaternary);
+
+  font-size: 12px;
+
+  line-height: 1.4;
+
+  font-family: var(--font-main);
+}
+
+/* BOTON */
+
+.final-form button {
+
+  align-self: center;
+
+  padding: 0.8rem 2.5rem;
+
+  background: var(--primary);
+
+  color: var(--tertiary);
+
+  border: none;
+
+  border-radius: 6px;
+
+  font-size: 28px;
+
+  font-family: var(--font-main);
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+.final-form button:hover {
+
+  transform: scale(1.05);
+}
+
+/* FOOTER */
+
+/* .final-footer {
+
+  border-top: 1px solid rgba(255,255,255,0.08);
+
+  padding-top: 2rem;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  gap: 2rem;
+} */
+
+/* .final-footer p {
+
+  color: var(--quaternary);
+
+  font-family: var(--font-main);
+
+  font-size: 24px;
+}
+
+
+.footer-links {
+
+  display: flex;
+
+  gap: 3rem;
+}
+
+.footer-links a {
+
+  color: var(--tertiary);
+
+  text-decoration: none;
+
+  font-family: var(--font-main);
+
+  font-size: 28px;
+
+  transition: 0.3s ease;
+}
+
+.footer-links a:hover {
+
+  opacity: 0.8;
+} */

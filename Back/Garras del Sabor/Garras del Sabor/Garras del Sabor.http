@@ -1,0 +1,6 @@
+@Garras_del_Sabor_HostAddress = http://localhost:5164
+
+GET {{Garras_del_Sabor_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

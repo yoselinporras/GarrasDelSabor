@@ -1,0 +1,176 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<RecetaCompleta>
+
+	<Pagina>Garras del Sabor</Pagina>
+
+	<Descripcion>Receta del dia de hoy</Descripcion>
+
+	<NombreReceta>Picadillo de Cáscara de Plátano</NombreReceta>
+
+	<ImagenPortada>/Images/recetas/picadillo.gif</ImagenPortada>
+
+	<historia>
+		El picadillo de cáscara de plátano verde es una receta tradicional costarricense que aprovecha ingredientes que normalmente son desechados, transformándolos en un platillo lleno de sabor y tradición. Esta preparación representa la cocina rural de muchas comunidades de Turrialba, donde el aprovechamiento de ingredientes y las recetas familiares forman parte de la identidad gastronómica local.
+	</historia>
+	
+	<Logos>
+		<Logo>/Images/logos/garrasSabor.png</Logo>
+		
+		
+		<Logo>/Images/logos/donpepe.png</Logo>
+
+		<Logo>/Images/logos/elguche.png</Logo>
+
+	</Logos>
+
+	
+
+	<Terminos>
+		TÉRMINOS Y CONDICIONES DE USO Y POLÍTICA DE PRIVACIDAD
+		Última actualización: Mayo de 2026
+
+		 Bienvenido a Garras del Sabor. Al utilizar nuestra plataforma y registrar tus datos, aceptas cumplir y estar sujeto a los siguientes términos y condiciones. Por favor, leelos atentamente antes de continuar.
+
+		1. Uso de tus Datos 
+		Al marcar la casilla, nos autorizas de forma expresa a usar tus datos personales (nombre, correo, etc.) exclusivamente para gestionar tu cuenta, personalizar tu experiencia con nuestro contenido y enviarte novedades del servicio.
+
+		2. Privacidad y Seguridad
+		Tu información está segura con nosotros. No compartiremos, venderemos ni cederemos tus datos a terceros bajo ninguna circunstancia, salvo por obligación legal.
+
+		3. Tus Derechos
+		Podés pedir el acceso, la corrección o la eliminación total de tus datos de nuestra base de datos en cualquier momento escribiéndonos a garrasdelsabor@gmail.com
+
+		4. Propiedad Intelectual
+		Todo el diseño, logos, fotos y contenido culinario de la plataforma son propiedad exclusiva de Garras del Sabor. Queda prohibida su copia o reproducción sin permiso.
+	</Terminos>
+
+	<Ingredientes>
+
+		<Ingrediente>
+			<Nombre>De 4 a 5 cáscaras de plátano verde</Nombre>
+
+			<Imagen>/Images/ingredientes/platano.png</Imagen>
+		</Ingrediente>
+
+		<Ingrediente>
+			<Nombre>1 lata atún </Nombre>
+
+			<Imagen>/Images/ingredientes/atun.png</Imagen>
+		</Ingrediente>
+
+		<Ingrediente>
+			<Nombre>1 Tomate</Nombre>
+
+			<Imagen>/Images/ingredientes/tomate.png</Imagen>
+		</Ingrediente>
+
+		<Ingrediente>
+			<Nombre>½ Cebolla</Nombre>
+
+			<Imagen>/Images/ingredientes/cebolla.webp</Imagen>
+		</Ingrediente>
+
+		<Ingrediente>
+			<Nombre>1 Chile</Nombre>
+
+			<Imagen>/Images/ingredientes/chileDulce.png</Imagen>
+		</Ingrediente>
+
+		<Ingrediente>
+			<Nombre>2 dientes de ajo</Nombre>
+
+			<Imagen>/Images/ingredientes/ajo.png</Imagen>
+		</Ingrediente>
+
+		<Ingrediente>
+			<Nombre>Aceite</Nombre>
+
+			<Imagen>/Images/ingredientes/aceite.png</Imagen>
+		</Ingrediente>
+
+		<Ingrediente>
+			<Nombre>Sal</Nombre>
+
+			<Imagen>/Images/ingredientes/sal.webp</Imagen>
+		</Ingrediente>
+
+	</Ingredientes>
+
+	<Pasos>
+
+		<Paso>
+
+			<Descripcion>1. Lavar bien las cáscaras de plátano.</Descripcion>
+
+			<Imagen>/Images/pasos/paso1.png</Imagen>
+
+		</Paso>
+
+		<Paso>
+
+			<Descripcion>2. Colocar las cáscaras en una olla con agua y hervirlas, luego se retiran las cáscaras del agua.</Descripcion>
+
+			<Imagen>/Images/pasos/paso2.png</Imagen>
+
+		</Paso>
+
+		<Paso>
+
+			<Descripcion>3. Picar las cáscaras en trozos pequeños.</Descripcion>
+
+			<Imagen>/Images/pasos/paso4.png</Imagen>
+
+		</Paso>
+
+		<Paso>
+
+			<Descripcion>4. Picar el chile dulce, la cebolla y el ajo en trozos pequeños.</Descripcion>
+
+			<Imagen>/Images/pasos/paso5.png</Imagen>
+
+		</Paso>
+
+		<Paso>
+
+			<Descripcion>5. En un sartén, sofreír cebolla, chile dulce, ajo al gusto</Descripcion>
+
+			<Imagen>/Images/pasos/paso6.png</Imagen>
+
+		</Paso>
+
+		<Paso>
+
+			<Descripcion>6. Agregar las cáscaras picadas.</Descripcion>
+
+			<Imagen>/Images/pasos/paso7.png</Imagen>
+
+		</Paso>
+
+		<Paso>
+
+			<Descripcion>7. Incorporar la sardina o el atún.</Descripcion>
+
+			<Imagen>/Images/pasos/paso8.png</Imagen>
+
+		</Paso>
+
+		<Paso>
+
+			<Descripcion>8. Agregarle sal al gusto y revolver.</Descripcion>
+
+			<Imagen>/Images/pasos/paso9.png</Imagen>
+
+		</Paso>
+
+		<Paso>
+
+			<Descripcion>9. Cocinar todo junto hasta obtener la textura de un picadillo. ¡Y listo! Solo queda emplatar y deleitarse con este exquisito picadillo.</Descripcion>
+
+			<Imagen>/Images/pasos/picadillo.png</Imagen>
+
+		</Paso>
+
+	</Pasos>
+
+</RecetaCompleta>

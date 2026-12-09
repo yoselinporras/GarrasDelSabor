@@ -1,0 +1,95 @@
+.ingredients-wrapper {
+
+  width: 100%;
+
+  min-height: 300vh;
+
+  position: relative;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  padding: 0 8%;
+}
+
+/* TITULO */
+
+.ingredients-title-container {
+
+  position: sticky;
+
+  top: 0;
+
+  height: 100vh;
+
+  width: 40%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+}
+
+.ingredients-title {
+
+  font-family: var(--font-main);
+  font-size: var(--h1-size);
+
+  color: var(--tertiary);
+
+  letter-spacing: 2px;
+}
+
+/* LISTA */
+
+.ingredients-list {
+
+  width: 50%;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  gap: 12rem;
+
+  padding: 20vh 0;
+}
+
+/* INGREDIENTE */
+
+.ingredient {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 2rem;
+}
+
+/* IMAGEN */
+
+.ingredient img {
+
+  width: 220px;
+
+  height: 220px;
+
+  object-fit: contain;
+}
+
+/* TEXTO */
+
+.ingredient p {
+
+  font-family: "Montserrat", sans-serif;
+
+  font-size: 34px;
+
+  color: var(--quaternary);
+
+  line-height: 1.4;
+}

@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Garras_del_Sabor</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="wwwroot\Images\logos\" />
+    <Folder Include="wwwroot\Images\ingredientes\" />
+    <Folder Include="wwwroot\Images\pasos\" />
+    <Folder Include="wwwroot\Images\recetas\" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,217 @@
+.mobile-final {
+
+  width: 100%;
+
+  min-height: 100vh;
+
+  padding: 6rem 0 5rem;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  gap: 4rem;
+
+  overflow: hidden;
+}
+
+/* TITULO */
+
+.mobile-final h2 {
+
+  color: var(--quaternary);
+
+  font-family: var(--font-main);
+
+  font-size: 30px;
+
+  font-weight: 600;
+
+  text-align: center;
+
+  line-height: 1.3;
+
+  padding: 0 2rem;
+}
+
+/* LAYOUT */
+
+.mobile-final-layout {
+
+  width: 100%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: flex-start;
+
+  gap: 1rem;
+
+  padding-right: 1.5rem;
+}
+
+/* IMAGEN LATERAL */
+
+.mobile-side-image {
+
+  width: 150px;
+
+  height: 260px;
+
+  overflow: hidden;
+
+  flex-shrink: 0;
+
+  display: flex;
+
+  justify-content: flex-start;
+
+  align-items: center;
+}
+
+/* IMAGEN */
+
+.mobile-side-image img {
+
+  width: 290px;
+
+  object-fit: contain;
+
+  margin-left: -150px;
+
+  filter: drop-shadow(0 10px 20px rgba(0,0,0,0.25));
+}
+
+/* TEXTO */
+
+.mobile-final-layout p {
+
+  flex: 1;
+
+  color: var(--quaternary);
+
+  font-family: var(--font-main);
+
+  font-size: 19px;
+
+  line-height: 1.8;
+
+  text-align: left;
+
+  max-width: 190px;
+}
+
+/* FORMULARIO */
+
+.mobile-final-form {
+
+  width: 100%;
+
+  max-width: 340px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 1.5rem;
+
+  padding: 0 1.5rem;
+}
+
+/* INPUTS */
+
+.mobile-final-form input {
+
+  width: 100%;
+
+  padding: 1rem;
+
+  border: none;
+
+  outline: none;
+
+  border-radius: 12px;
+
+  background: rgba(255,255,255,0.08);
+
+  color: var(--white);
+
+  font-family: var(--font-main);
+
+  font-size: 16px;
+
+  backdrop-filter: blur(6px);
+}
+
+.mobile-final-form input::placeholder {
+
+  color: rgba(255,255,255,0.45);
+}
+
+/* CHECKBOX */
+
+.mobile-checkbox {
+
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 0.8rem;
+}
+
+.mobile-checkbox input {
+
+  width: 18px;
+
+  height: 18px;
+
+  margin-top: 2px;
+}
+
+.mobile-checkbox span {
+
+  color: var(--quaternary);
+
+  font-size: 13px;
+
+  line-height: 1.5;
+
+  font-family: var(--font-main);
+
+  text-decoration: underline;
+}
+
+/* BOTON */
+
+.mobile-final-form button {
+
+  padding: 1rem;
+
+  border: none;
+
+  border-radius: 14px;
+
+  background: rgba(92, 145, 88, 0.9);
+
+  color: var(--tertiary);
+
+  font-family: var(--font-main);
+
+  font-size: 22px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+
+  backdrop-filter: blur(6px);
+}
+
+.mobile-final-form button:hover {
+
+  transform: scale(1.03);
+}

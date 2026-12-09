@@ -1,0 +1,112 @@
+.footer {
+
+  width: 100%;
+
+  background: #000000;
+
+  padding: 2rem 4rem;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  gap: 3rem;
+
+  border-top:
+    1px solid rgba(255,255,255,0.08);
+}
+
+/* IZQUIERDA */
+
+.footer-left p {
+
+  color: var(--quaternary);
+
+  font-family: var(--font-main);
+
+  font-size: 20px;
+
+  line-height: 1.5;
+
+  max-width: 450px;
+}
+
+/* DERECHA */
+
+.footer-right {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 3rem;
+}
+
+/* LINKS */
+
+.footer-right a,
+.terms-button {
+
+  position: relative;
+
+  background: none;
+
+  border: none;
+
+  color: var(--tertiary);
+
+  text-decoration: none;
+
+  font-family: var(--font-main);
+
+  font-size: 20px;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.3s ease,
+    opacity 0.3s ease;
+}
+
+/* HOVER */
+
+.footer-right a:hover,
+.terms-button:hover {
+
+  transform: translateY(-3px);
+
+  opacity: 0.85;
+}
+
+/* LINEA */
+
+.footer-right a::after,
+.terms-button::after {
+
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+
+  bottom: -6px;
+
+  width: 0%;
+
+  height: 1px;
+
+  background: var(--tertiary);
+
+  transition:
+    width 0.3s ease;
+}
+
+/* ANIMACION */
+
+.footer-right a:hover::after,
+.terms-button:hover::after {
+
+  width: 100%;
+}

@@ -1,0 +1,118 @@
+.mobile-footer {
+
+  width: 100%;
+
+  padding: 3rem 2rem;
+
+  background: #000;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 2rem;
+
+  text-align: center;
+
+  border-top:
+    1px solid rgba(255,255,255,0.08);
+}
+
+/* TEXTO */
+
+.footer-text {
+
+  color: var(--quaternary);
+
+  font-family: var(--font-main);
+
+  font-size: 20px;
+
+  line-height: 1.6;
+
+  max-width: 320px;
+}
+
+/* LINKS */
+
+.mobile-footer-links {
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  gap: 1.2rem;
+}
+
+/* LINKS Y BOTON */
+
+.mobile-footer-links a,
+.terms-button {
+
+  position: relative;
+
+  background: transparent;
+
+  border: none;
+
+  color: var(--tertiary);
+
+  text-decoration: none;
+
+  font-family: var(--font-main);
+
+  font-size: 20px;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.3s ease,
+    opacity 0.3s ease;
+}
+
+/* HOVER */
+
+.mobile-footer-links a:hover,
+.terms-button:hover {
+
+  transform: translateY(-2px);
+
+  opacity: 0.85;
+}
+
+/* LINEA */
+
+.mobile-footer-links a::after,
+.terms-button::after {
+
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+
+  bottom: -5px;
+
+  width: 0%;
+
+  height: 1px;
+
+  background: var(--tertiary);
+
+  transition:
+    width 0.3s ease;
+}
+
+/* ANIMACION */
+
+.mobile-footer-links a:hover::after,
+.terms-button:hover::after {
+
+  width: 100%;
+}

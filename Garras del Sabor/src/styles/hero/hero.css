@@ -1,0 +1,60 @@
+.hero {
+  width: 100%;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  overflow: hidden;
+  padding: 2rem;
+    background: transparent;
+
+}
+
+/* GARRAS DEL SABOR */
+.hero-logo {
+  font-family: var(--font-logo);
+  font-size: var(--logo-size);
+  color: var(--tertiary);
+  margin-bottom: 0.5rem;
+}
+
+/* RECETA DEL DIA */
+.hero-subtitle {
+  font-family: var(--font-main);
+  font-size: var(--h1-size);
+  font-weight: 600;
+  color: var(--quaternary);
+  margin-bottom: 3rem;
+}
+
+/* IMAGEN */
+.hero-image {
+  width: min(220px, 90vw);
+  object-fit: contain;
+}
+
+/* NOMBRE RECETA */
+.hero-recipe {
+  margin-top: 2rem;
+  font-family: var(--font-main);
+  font-size: var(--h1-size);
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--tertiary);
+}
+
+/* INDICADOR SCROLL */
+.scroll-indicator {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  color: var(--tertiary);
+  font-size: 3rem;
+  font-weight: 300;
+  opacity: 0.7;
+  z-index: 4;
+  pointer-events: none;
+}

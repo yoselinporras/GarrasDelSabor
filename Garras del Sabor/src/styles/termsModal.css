@@ -1,0 +1,72 @@
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(6px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+  animation: fadeIn 0.3s ease;
+}
+
+/* CAJA */
+.modal-content {
+  width: 600px;
+  max-width: 90%;
+  max-height: 80vh;
+  overflow-y: auto;
+  background: linear-gradient(
+    180deg,
+    #2F5D3E 0%,
+    #1F3D2B 100%
+  );
+  border: 1px solid rgba(230,198,91,0.5);
+  padding: 3rem;
+  border-radius: 12px;
+  position: relative;
+}
+
+/* TITULO */
+.modal-content h2 {
+  color: var(--tertiary);
+  font-family: var(--font-main);
+  font-size: 32px;
+  margin-bottom: 2rem;
+}
+
+/* TEXTO */
+.modal-content p {
+  color: var(--quaternary);
+  font-family: var(--font-main);
+  font-size: 18px;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+}
+
+/* BOTON */
+.close-button {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: none;
+  border: none;
+  color: var(--quaternary);
+  font-size: 28px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.close-button:hover {
+  transform: rotate(90deg);
+}
+
+/* ANIMACION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

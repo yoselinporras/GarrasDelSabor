@@ -1,0 +1,34 @@
+.mobile-story-section {
+  min-height: 100vh;
+  padding: 5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 2rem;
+}
+
+/* TITULO */
+.mobile-story-section h2 {
+  color: var(--tertiary);
+  font-family: var(--font-main);
+  font-size: 2.2rem;
+  line-height: 1.2;
+}
+
+/* IMAGEN */
+.mobile-story-image {
+  width: 100%;
+  max-width: 220px;
+  object-fit: contain;
+}
+
+/* TEXTO */
+.mobile-story-text {
+  color: var(--quaternary);
+  font-family: var(--font-main);
+  font-size: 1rem;
+  line-height: 1.8;
+  max-width: 95%;
+}

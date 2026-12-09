@@ -1,0 +1,39 @@
+:root {
+  /* COLORES PRINCIPALES */
+  --primary: #2f5d3e;
+  --secondary: #1f3d2b;
+  --tertiary: #e6c65b;
+  --quaternary: #f4ede4;
+  --black: #1c1b1b;
+  --white: #fffbf9;
+
+  /* GRADIENTES */
+  --background-gradient: linear-gradient(
+    180deg,
+    var(--primary) 29%,
+    var(--secondary) 100%
+  );
+
+  /* TIPOGRAFIAS */
+  --font-logo: "Arbutus Slab", serif;
+  --font-main: "Montserrat", sans-serif;
+
+  /* TAMAÑOS */
+  --logo-size: 48px;
+  --h1-size: 36px;
+  --h2-size: 24px;
+  --p-size: 20px;
+
+  /* TRANSICIONES */
+  --transition-slow: 0.8s ease;
+  --transition-medium: 0.5s ease;
+  --transition-fast: 0.3s ease;
+
+  /* SOMBRAS */
+  --shadow-soft: 0px 10px 30px rgba(0, 0, 0, 0.15);
+
+  /* BORDER RADIUS */
+  --radius-large: 30px;
+  --radius-medium: 16px;
+  --radius-small: 8px;
+}
