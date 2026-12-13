@@ -2,71 +2,58 @@
 .preparation-wrapper {
   position: relative;
   width: 100%;
-  padding-bottom: 6rem;
+  padding: clamp(5rem, 10vh, 8rem) 0 clamp(3rem, 8vh, 6rem);
 }
 
-/* TITULO */
+/* TITULO: bloque normal encima de las tarjetas (ya no queda fijo al hacer scroll) */
 .preparation-title-container {
-  position: sticky;
-  top: 72px;
-  height: 22vh;
   display: flex;
   justify-content: center;
   align-items: center;
-  pointer-events: none;
-  z-index: 5;
-  max-width: 1600px;
-  margin: 0 auto;
+  margin: 0 auto clamp(1rem, 3vh, 2rem);
 }
 
 .preparation-title {
   color: var(--tertiary);
   font-family: var(--font-main);
-  font-size: var(--h1-size);
+  font-size: clamp(1.75rem, 1.5vw + 1rem, 3rem);
   font-weight: 600;
   letter-spacing: 4px;
 }
 
-/* GRUPO */
+/* GRUPO DE 3 TARJETAS */
 .step-group {
   width: 100%;
-  min-height: 100vh;
+  max-width: 1200px;
+  margin: 0 auto;
 
   display: grid;
-
   grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.25rem, 2.5vw, 2.5rem);
 
-  gap: 2rem;
-
-  padding: 4rem clamp(1rem, 3vw, 4rem) 8rem;
+  padding: clamp(1.5rem, 4vh, 3rem) clamp(1.5rem, 4vw, 3rem);
 
   align-items: stretch;
-
-  max-width: 1600px;
-  margin: 0 auto;
 }
 
 /* CARD */
-.step-card {
-  .step-card {
+.step-group .step-card {
   position: relative;
-
-  min-height: 60vh;
-
   width: 100%;
+  min-height: clamp(360px, 52vh, 500px);
 
-  background: rgba(255,255,255,0.03);
-  border: 1px solid rgba(255,255,255,0.08);
-
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
   backdrop-filter: blur(10px);
   border-radius: 24px;
 
-  padding: 2rem 2.5rem;
+  padding: clamp(1.25rem, 2vw, 2rem);
 
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   align-items: center;
+  gap: 1.5rem;
 
   overflow: hidden;
 
@@ -74,20 +61,10 @@
     transform 0.4s ease,
     border 0.4s ease;
 }
-}
 
-.step-card:hover {
+.step-group .step-card:hover {
   transform: translateY(-10px);
-  border:1px solid rgba(255,255,255,0.18);
-}
-
-/* NUMERO */
-.step-number {
-  color:rgba(255,255,255,0.2);
-  font-size: 14px;
-  letter-spacing: 3px;
-  font-family: var(--font-main);
-  align-self: flex-start;
+  border: 1px solid rgba(255, 255, 255, 0.18);
 }
 
 /* TEXTO */
@@ -99,13 +76,13 @@
   align-items: center;
 }
 
-.step-card p {
+.step-group .step-card p {
   color: var(--quaternary);
   font-family: var(--font-main);
-  font-size: 1.4rem;
-  line-height: 1.8;
+  font-size: clamp(1rem, 0.5vw + 0.8rem, 1.35rem);
+  line-height: 1.6;
   text-align: center;
-  max-width: 90%;
+  max-width: 95%;
 }
 
 /* IMAGEN */
@@ -114,39 +91,18 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  margin-top: 2rem;
 }
 
-.step-card img {
+.step-group .step-card img {
   width: 100%;
-  max-width: 260px;
-
+  max-width: clamp(150px, 16vw, 240px);
   height: auto;
-  max-height: 260px;
-
+  max-height: clamp(150px, 26vh, 240px);
   object-fit: contain;
-
-  filter: drop-shadow(0 20px 30px rgba(0,0,0,0.25));
-
+  filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.25));
   transition: transform 0.5s ease;
 }
 
-.step-card:hover img {
+.step-group .step-card:hover img {
   transform: scale(1.06);
-}
-
-@media (max-width: 1400px) {
-
-  .step-group {
-    gap: 1.5rem;
-    padding: 4rem 1.5rem 6rem;
-  }
-
-  .step-card p {
-    font-size: 1.15rem;
-  }
-
-  .step-card img {
-    max-width: 210px;
-  }
 }

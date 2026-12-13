@@ -11,6 +11,8 @@
   width: 100%;
   background: var(--background-gradient);
   background-attachment: fixed;
+  /* Las animaciones de entrada empiezan fuera de la pantalla: esto evita la barra horizontal */
+  overflow-x: clip;
 
 }
 /* 

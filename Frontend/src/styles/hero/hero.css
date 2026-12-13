@@ -7,15 +7,17 @@
   align-items: center;
   text-align: center;
   overflow: hidden;
-  padding: 2rem;
-    background: transparent;
-
+  padding: clamp(2rem, 6vh, 5rem) 2rem;
+  background: transparent;
 }
+
+/* Los tamaños crecen y se achican con la pantalla (mínimo, ideal, máximo). */
 
 /* GARRAS DEL SABOR */
 .hero-logo {
   font-family: var(--font-logo);
-  font-size: var(--logo-size);
+  font-size: clamp(2.5rem, 2.5vw + 1.6rem, 5rem);
+  line-height: 1.1;
   color: var(--tertiary);
   margin-bottom: 0.5rem;
 }
@@ -23,38 +25,38 @@
 /* RECETA DEL DIA */
 .hero-subtitle {
   font-family: var(--font-main);
-  font-size: var(--h1-size);
+  font-size: clamp(1.5rem, 1.4vw + 1rem, 2.75rem);
   font-weight: 600;
   color: var(--quaternary);
-  margin-bottom: 3rem;
+  margin-bottom: clamp(1.5rem, 5vh, 3.5rem);
 }
 
-/* IMAGEN */
+/* IMAGEN: recortada en círculo para ocultar el fondo verde del GIF */
 .hero-image {
-  width: min(220px, 90vw);
-  object-fit: contain;
+  width: clamp(200px, min(38vh, 30vw), 480px);
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
+  clip-path: circle(49.5%);
 }
 
 /* NOMBRE RECETA */
 .hero-recipe {
-  margin-top: 2rem;
+  margin-top: clamp(1.5rem, 4vh, 3rem);
   font-family: var(--font-main);
-  font-size: var(--h1-size);
+  font-size: clamp(1.6rem, 1.5vw + 1rem, 3rem);
   font-weight: 600;
   line-height: 1.2;
   color: var(--tertiary);
 }
 
-/* INDICADOR SCROLL */
+/* INDICADOR SCROLL: va debajo del nombre para no encimarse */
 .scroll-indicator {
-  position: absolute;
-  bottom: 2rem;
-  left: 50%;
-  transform: translateX(-50%);
+  margin-top: clamp(1rem, 4vh, 3rem);
   color: var(--tertiary);
-  font-size: 3rem;
+  font-size: clamp(2.25rem, 1.5vw + 1.5rem, 3.5rem);
   font-weight: 300;
+  line-height: 1;
   opacity: 0.7;
-  z-index: 4;
   pointer-events: none;
 }

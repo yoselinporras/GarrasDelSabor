@@ -49,9 +49,16 @@
 
 .mobile-dish {
 
-  width: 240px;
+  width: min(240px, 70vw);
 
-  object-fit: contain;
+  aspect-ratio: 1;
+
+  object-fit: cover;
+
+  /* Recorte en círculo para ocultar el fondo verde del GIF */
+  border-radius: 50%;
+
+  clip-path: circle(49.5%);
 }
 
 /* TITULO */
