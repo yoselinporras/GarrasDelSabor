@@ -31,7 +31,9 @@ jobs:
           cache: npm
           cache-dependency-path: Frontend/package-lock.json
 
-      - run: npm ci
+      # npm install (y no npm ci) porque el package-lock.json se genera en Windows
+      # y en Linux faltan algunas dependencias opcionales.
+      - run: npm install --no-audit --no-fund
       - run: npm run build
 
       - uses: actions/upload-pages-artifact@v3
