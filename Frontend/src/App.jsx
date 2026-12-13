@@ -1,5 +1,4 @@
-import { useEffect, useState } from "react";
-
+import RecetaData from "./data/RecetaData";
 import PreparationSection from "./sections/preparation/PreparationSection";
 import Navbar from "./components/navbar/Navbar";
 import Footer from "./components/footer/Footer";
@@ -9,45 +8,17 @@ import FinalSection from "./sections/final/FinalSection";
 import StorySection from "./sections/story/StorySection";
 
 function App() {
-  const [receta, setReceta] = useState(null);
-
-  const API = "https://localhost:7073";
+  // Los datos vienen de la clase RecetaData (src/data/RecetaData.js), ya no de la API.
+  const API = RecetaData.rutaBase;
 
   const cleanText = (text) => {
     if (!text) return "";
     return text.replace(/\n/g, "").replace(/\t/g, "").trim();
   };
 
-  const cleanPath = (path) => {
-    if (!path) return "";
-    return `${API}${path.startsWith("/") ? path : `/${path}`}`;
-  };
+  const cleanPath = (path) => RecetaData.imagen(path);
 
-  useEffect(() => {
-    fetch(`${API}/api/Recetas`)
-      .then((res) => res.json())
-      .then((data) => {
-        console.log("RESPUESTA BACKEND:", data);
-        setReceta(data);
-      })
-      .catch((err) => console.error(err));
-  }, []);
-
-  if (!receta) {
-    return <h1>Cargando...</h1>;
-  }
-
-  const safeReceta = {
-    logos: receta?.logos ?? [],
-    ingredientes: receta?.ingredientes ?? [],
-    pasos: receta?.pasos ?? [],
-    pagina: receta?.pagina ?? "",
-    descripcion: receta?.descripcion ?? "",
-    nombreReceta: receta?.nombreReceta ?? "",
-    terminos: receta?.terminos ?? "",
-    imagenPortada: receta?.imagenPortada ?? "",
-    historia: receta?.historia ?? "",
-  };
+  const safeReceta = RecetaData;
 
   return (
     <main className="app-container">

@@ -30,7 +30,7 @@ function MobileFinalSection({
     path ? path.trim() : "";
 
   // ENVIAR FORM
-  const handleSubmit = async (e) => {
+  const handleSubmit = (e) => {
 
     e.preventDefault();
 
@@ -46,50 +46,19 @@ function MobileFinalSection({
       return;
     }
 
-    try {
+    // Sitio estático (sin API): no se guardan los datos, solo se muestra la confirmación.
 
-      const response = await fetch(
-        "https://localhost:7073/api/Usuarios",
-        {
-          method: "POST",
+    // ✅ ALERTA EXITO
+    setShowSuccessAlert(true);
 
-          headers: {
-            "Content-Type": "application/json"
-          },
+    setTimeout(() => {
+      setShowSuccessAlert(false);
+    }, 1800);
 
-          body: JSON.stringify({
-            nombre,
-            correo
-          })
-        }
-      );
-
-      const data = await response.json();
-
-      console.log(data);
-
-      // ✅ ALERTA EXITO
-      setShowSuccessAlert(true);
-
-      setTimeout(() => {
-        setShowSuccessAlert(false);
-      }, 1800);
-
-      // LIMPIAR FORM
-      setNombre("");
-      setCorreo("");
-      setAceptaTerminos(false);
-
-    } catch (error) {
-
-      console.error(error);
-
-      setShowTermsAlert(true);
-
-      setTimeout(() => {
-        setShowTermsAlert(false);
-      }, 1800);
-    }
+    // LIMPIAR FORM
+    setNombre("");
+    setCorreo("");
+    setAceptaTerminos(false);
   };
 
   return (

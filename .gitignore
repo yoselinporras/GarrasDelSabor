@@ -8,3 +8,6 @@ obj/
 # Node
 node_modules/
 dist/
+
+# Configuración local de Claude Code
+.claude/

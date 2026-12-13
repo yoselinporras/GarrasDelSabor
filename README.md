@@ -1,6 +1,22 @@
 # Garras del Sabor
 
-Aplicación web de recetas con un frontend en React (Vite) y una API en ASP.NET Core que guarda los datos en archivos XML.
+Aplicación web de recetas hecha con React (Vite). El repositorio también incluye una API en ASP.NET Core que guarda los datos en archivos XML.
+
+**Sitio publicado:** https://yoselinporras.github.io/GarrasDelSabor/
+
+## Versión estática (GitHub Pages)
+
+El frontend ya no depende de la API para funcionar:
+
+- Los datos de la receta (textos, ingredientes, pasos, logos y términos) están en la clase [`Frontend/src/data/RecetaData.js`](Frontend/src/data/RecetaData.js). Para cambiar el contenido, edita esa clase.
+- Las imágenes están en `Frontend/public/Images`.
+- El formulario de registro muestra la confirmación, pero no guarda los datos en ningún lado.
+
+Cada vez que se sube algo a la rama `main`, el workflow [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) compila el frontend y lo publica en GitHub Pages.
+
+**Configuración inicial (una sola vez):** en GitHub, entra a **Settings → Pages** y en **Source** elige **GitHub Actions**.
+
+> Si cambias el nombre del repositorio, actualiza también `base` en `Frontend/vite.config.js`.
 
 ## Estructura
 
@@ -18,9 +34,9 @@ Garras del Sabor/
 
 ## Cómo correr el proyecto
 
-Hay que levantar primero el backend y luego el frontend, cada uno en su propia terminal.
+Para ver el sitio basta con el frontend (paso 2). El backend es opcional: el frontend ya no lo usa, pero sigue en el repositorio.
 
-### 1. Backend (API)
+### 1. Backend (API, opcional)
 
 ```powershell
 cd "Backend/Garras del Sabor/Garras del Sabor"
@@ -34,8 +50,6 @@ dotnet run --launch-profile https
 
 Con Visual Studio: abre `Backend/Garras del Sabor/Garras del Sabor.sln`, elige el perfil **https** y presiona F5.
 
-> El frontend llama a la API en `https://localhost:7073`, así que el backend tiene que correr con el perfil **https**.
-
 ### 2. Frontend (sitio web)
 
 ```powershell
@@ -44,7 +58,7 @@ npm install
 npm run dev
 ```
 
-El sitio queda en la dirección que muestra Vite en la terminal (normalmente `http://localhost:5173`).
+El sitio queda en la dirección que muestra Vite en la terminal (normalmente `http://localhost:5173/GarrasDelSabor/`).
 
 ## Otros comandos del frontend
 
