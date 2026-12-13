@@ -5,6 +5,7 @@ import "../../styles/final/mobileFinal.css";
 
 import TermsModal from "../../components/TermsModal";
 import AlertModal from "../../components/AlertModal";
+import PlatoPortada from "../../components/PlatoPortada";
 
 function MobileFinalSection({
   titulo,
@@ -25,9 +26,6 @@ function MobileFinalSection({
 
   const cleanText = (text) =>
     text ? text.replace(/\n/g, "").replace(/\t/g, "").trim() : "";
-
-  const cleanPath = (path) =>
-    path ? path.trim() : "";
 
   // ENVIAR FORM
   const handleSubmit = (e) => {
@@ -98,8 +96,7 @@ function MobileFinalSection({
         <div className="mobile-final-layout">
 
           <div className="mobile-side-image">
-            <img
-              src={cleanPath(imagenPortada)}
+            <PlatoPortada
               alt={cleanText(titulo)}
             />
           </div>

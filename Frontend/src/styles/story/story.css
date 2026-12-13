@@ -45,13 +45,7 @@
   align-items: center;
 }
 
-.story-image img {
+.story-image video {
   width: 100%;
-  max-width: 500px;
-  object-fit: contain;
-  border-radius: 20px;
-  background: rgba(0, 0, 0, 0.12);
-  backdrop-filter: blur(4px);
-  border: 1px solid rgba(255,255,255,0.05);
-  padding: 1.5rem;
+  max-width: 460px;
 }

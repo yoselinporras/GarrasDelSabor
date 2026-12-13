@@ -12,7 +12,11 @@ class RecetaData {
 
   static nombreReceta = "Picadillo de Cáscara de Plátano";
 
-  static imagenPortada = "/Images/recetas/picadillo.gif";
+  // Foto fija del plato: se muestra mientras carga el video.
+  static imagenPortada = "/Images/recetas/picadillo.png";
+
+  // Video del plato (antes era un GIF de 41 MB).
+  static videoPortada = "/Images/recetas/picadillo.mp4";
 
   static historia =
     "El picadillo de cáscara de plátano verde es una receta tradicional costarricense que aprovecha ingredientes que normalmente son desechados, transformándolos en un platillo lleno de sabor y tradición. Esta preparación representa la cocina rural de muchas comunidades de Turrialba, donde el aprovechamiento de ingredientes y las recetas familiares forman parte de la identidad gastronómica local.";

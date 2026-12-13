@@ -15,7 +15,17 @@
   overflow-x: clip;
 
 }
-/* 
+/* PLATO: el video se recorta en círculo para ocultar su fondo verde */
+.plato-circulo {
+  display: block;
+  aspect-ratio: 1;
+  height: auto;
+  object-fit: cover;
+  border-radius: 50%;
+  clip-path: circle(49.5%);
+}
+
+/*
 * {
   outline: 1px solid red;
 } */

@@ -3,14 +3,24 @@
   position: relative;
   width: 100%;
   padding: clamp(5rem, 10vh, 8rem) 0 clamp(3rem, 8vh, 6rem);
+  /* Al saltar desde el menú, la sección empieza justo debajo de la barra fija */
+  scroll-margin-top: 72px;
 }
 
-/* TITULO: bloque normal encima de las tarjetas (ya no queda fijo al hacer scroll) */
+/* TITULO: queda fijo debajo del menú (72px) mientras se recorre la sección.
+   Usa el mismo fondo de la página para que las tarjetas pasen por debajo y no se vean a través. */
 .preparation-title-container {
+  position: sticky;
+  top: 72px;
+  z-index: 50;
+
   display: flex;
   justify-content: center;
   align-items: center;
-  margin: 0 auto clamp(1rem, 3vh, 2rem);
+  padding: clamp(0.75rem, 2vh, 1.25rem) 0;
+
+  background: var(--background-gradient);
+  background-attachment: fixed;
 }
 
 .preparation-title {
@@ -57,13 +67,11 @@
 
   overflow: hidden;
 
-  transition:
-    transform 0.4s ease,
-    border 0.4s ease;
+  transition: border 0.4s ease;
 }
 
+/* Al pasar el cursor solo se aclara el borde (la tarjeta ya no se mueve hacia arriba) */
 .step-group .step-card:hover {
-  transform: translateY(-10px);
   border: 1px solid rgba(255, 255, 255, 0.18);
 }
 

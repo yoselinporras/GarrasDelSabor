@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import "../../styles/hero/hero.css";
+import PlatoPortada from "../../components/PlatoPortada";
 
 function DesktopHero({ pagina, descripcion, nombreReceta, imagenPortada }) {
   const cleanText = (text) => {
@@ -42,9 +43,8 @@ function DesktopHero({ pagina, descripcion, nombreReceta, imagenPortada }) {
 
       {/* IMAGEN */}
 
-      <motion.img
+      <PlatoPortada
         className="hero-image"
-        src={imagenPortada}
         alt={cleanText(nombreReceta)}
         initial={{
           opacity: 0,

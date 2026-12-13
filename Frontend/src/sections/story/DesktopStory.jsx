@@ -1,5 +1,6 @@
 import "../../styles/story/story.css";
 import { motion } from "framer-motion";
+import PlatoPortada from "../../components/PlatoPortada";
 
 function DesktopStory({
   historia,
@@ -89,8 +90,7 @@ function DesktopStory({
         }}
       >
 
-        <img
-          src={imagenPortada}
+        <PlatoPortada
           alt={cleanText(nombreReceta)}
         />
 

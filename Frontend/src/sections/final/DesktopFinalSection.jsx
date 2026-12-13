@@ -5,6 +5,7 @@ import "../../styles/final/final.css";
 
 import TermsModal from "../../components/TermsModal";
 import AlertModal from "../../components/AlertModal";
+import PlatoPortada from "../../components/PlatoPortada";
 
 function DesktopFinalSection({
   titulo,
@@ -112,8 +113,7 @@ function DesktopFinalSection({
           viewport={{ once: true }}
         >
 
-          <img
-            src={imagenPortada}
+          <PlatoPortada
             alt={cleanText(titulo)}
           />
 

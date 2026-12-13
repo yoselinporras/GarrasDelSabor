@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import "../../styles/hero/mobileHero.css";
+import PlatoPortada from "../../components/PlatoPortada";
 
 function MobileHero({
   pagina,
@@ -10,9 +11,6 @@ function MobileHero({
 
   const cleanText = (text) =>
     text ? text.replace(/\n/g, "").replace(/\t/g, "").trim() : "";
-
-  const cleanPath = (path) =>
-    path ? path.trim() : "";
 
   return (
     <section className="mobile-hero" id="home">
@@ -38,9 +36,8 @@ function MobileHero({
       </motion.p>
 
       {/* IMAGEN */}
-      <motion.img
+      <PlatoPortada
         className="mobile-dish"
-        src={cleanPath(imagenPortada)}
         alt={cleanText(nombreReceta)}
         initial={{ opacity: 0, y: 80 }}
         animate={{ opacity: 1, y: 0 }}
